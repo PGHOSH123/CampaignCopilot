@@ -1,0 +1,22 @@
+[
+ {"question": "How much of quarterly spend can a single channel receive?", "source": "marketing_strategy.md", "expected": "40 percent"},
+ {"question": "How many campaigns may a business customer get in 30 days?", "source": "marketing_strategy.md", "expected": "No more than two"},
+ {"question": "Who has to review changes to budget allocation?", "source": "marketing_strategy.md", "expected": "A human marketing manager"},
+ {"question": "Can analysts list individual customers in reports?", "source": "marketing_strategy.md", "expected": "No, only aggregated results"},
+ {"question": "What is the minimum number of customers per A/B variant?", "source": "experiment_playbook.md", "expected": "1,000"},
+ {"question": "What is the shortest allowed duration of a test?", "source": "experiment_playbook.md", "expected": "14 days"},
+ {"question": "When should a new variant be adopted?", "source": "experiment_playbook.md", "expected": "Only if significant at the 5 percent level"},
+ {"question": "Which personal attributes must not be used for targeting?", "source": "responsible_ai_policy.md", "expected": "Religion, caste, gender and other sensitive attributes"},
+ {"question": "How long are prompts and approvals kept?", "source": "responsible_ai_policy.md", "expected": "Twelve months"},
+ {"question": "Which offer suits acquisition campaigns?", "source": "offer_guide.md", "expected": "Fee Waiver"},
+ {"question": "How long is the expense management tool trial?", "source": "offer_guide.md", "expected": "60 days"},
+ {"question": "Which offer needs finance approval above the standard rate?", "source": "offer_guide.md", "expected": "Bonus Points"},
+ {"question": "How many conversions were there in total?", "sql": "SELECT SUM(conversions) FROM campaign_summary"},
+ {"question": "How many campaigns are there?", "sql": "SELECT COUNT(*) FROM campaign_summary"},
+ {"question": "What was the total campaign spend in INR?", "sql": "SELECT SUM(cost_inr) FROM campaign_summary"},
+ {"question": "Which channel has the highest cost per conversion?", "sql": "SELECT channel FROM campaign_summary GROUP BY channel ORDER BY SUM(cost_inr)*1.0/SUM(conversions) DESC LIMIT 1"},
+ {"question": "Which channel has the highest click-through rate?", "sql": "SELECT channel FROM campaign_summary GROUP BY channel ORDER BY SUM(clicks)*1.0/SUM(impressions) DESC LIMIT 1"},
+ {"question": "How many customers are in the West region?", "sql": "SELECT COUNT(*) FROM customers WHERE region='West'"},
+ {"question": "What is the total number of clicks?", "sql": "SELECT SUM(clicks) FROM campaign_summary"},
+ {"question": "Which single campaign had the most conversions? Give its campaign id.", "sql": "SELECT campaign_id FROM campaign_summary ORDER BY conversions DESC, campaign_id LIMIT 1"}
+]

@@ -1,0 +1,219 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "questions": 20,
+    "errors": 0,
+    "recall@3": 1.0,
+    "mrr": 1.0,
+    "data_correct": 1.0,
+    "right_source_used": 0.917,
+    "citation_tags_ok": 1.0,
+    "relevance": 4.8,
+    "faithfulness": 4.75,
+    "seconds": 13.825,
+    "tokens_including_judge": 1278.45,
+    "consistency": 1.0
+  },
+  "rows": [
+    {
+      "question": "How much of quarterly spend can a single channel receive?",
+      "answer": "Based on the provided evidence, no single channel may receive more than 40 percent of quarterly spend [D1].",
+      "seconds": 5.2,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1645
+    },
+    {
+      "question": "How many campaigns may a business customer get in 30 days?",
+      "answer": "Based on the guidelines, a business customer should receive no more than two campaigns in any 30-day period [D1].",
+      "seconds": 11.7,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1805
+    },
+    {
+      "question": "Who has to review changes to budget allocation?",
+      "answer": "Based on the provided evidence, changes to budget allocation require review by a human marketing manager [D1].",
+      "seconds": 6.5,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1342
+    },
+    {
+      "question": "Can analysts list individual customers in reports?",
+      "answer": "Based on the provided evidence, analysts must use aggregated results in reports and must not list individual customers [D1]. \n\n*Experiment to test (for human review):* Assess current reporting templates to confirm that all customer identifiers are completely removed and replaced with aggregated metrics prior to publication.",
+      "seconds": 5.5,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1869
+    },
+    {
+      "question": "What is the minimum number of customers per A/B variant?",
+      "answer": "Based on the evidence, every variant in an A/B test must have at least 1,000 customers [D1]. Smaller tests are reported as inconclusive [D1].",
+      "seconds": 6.5,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 2054
+    },
+    {
+      "question": "What is the shortest allowed duration of a test?",
+      "answer": "Based on the provided evidence, the shortest allowed duration of a test is at least 14 days so that both weekday and weekend behavior are covered [D1].",
+      "seconds": 5.5,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1369
+    },
+    {
+      "question": "When should a new variant be adopted?",
+      "answer": "Based on the evidence, a new variant should be adopted only if the difference in the primary metric is statistically significant at the 5 percent level [D1]. \n\nAdditionally, the following guidelines and experiments must be tested and reviewed:\n* Run each A/B test until every variant reaches at least 1,000 customers [D1].\n* Ensure the test runs for a minimum of 14 days to cover both weekday and weekend behaviour [D1].\n* Every new offer must be tested with random A/B assignment prior to a wider rollout [D2].\n* Adopted variants must be reviewed by a human marketing manager [D2, D3].",
+      "seconds": 14.3,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 4,
+      "tokens_including_judge": 1592
+    },
+    {
+      "question": "Which personal attributes must not be used for targeting?",
+      "answer": "Based on the provided evidence, targeting must not use religion, caste, gender, or other sensitive personal attributes [D1].",
+      "seconds": 17.0,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1670
+    },
+    {
+      "question": "How long are prompts and approvals kept?",
+      "answer": "Based on the provided evidence, prompts, sources, and approvals are retained for twelve months for audit [D1].",
+      "seconds": 15.7,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1348
+    },
+    {
+      "question": "Which offer suits acquisition campaigns?",
+      "answer": "Based on the provided acquisition campaign data, the **Expense Tool Trial** offer is the most suitable, as it achieves the highest performance metrics [DATA]. \n\nTo confirm this finding, we recommend running the following experiments for human review:\n\n* **Experiment 1:** Test shifting a larger portion of the acquisition budget to the Expense Tool Trial offer to see if its superior ROI (8.56) and acquisition efficiency (0.0050) scale under higher spend [DATA].\n* **Experiment 2:** A/B test the Expense Tool Trial against Cashback (ROI of 2.61) and Bonus Points (ROI of 1.38) in a new audience segment to validate its effectiveness [DATA].\n\nThe evidence does not contain data on other campaign objectives, retention rates, or long-term customer value [DATA].",
+      "seconds": 9.5,
+      "citation_tags_ok": true,
+      "right_source_used": false,
+      "relevance": 1,
+      "faithfulness": 1,
+      "tokens_including_judge": 1261
+    },
+    {
+      "question": "How long is the expense management tool trial?",
+      "answer": "Based on the provided evidence, the free trial of the expense management tool is 60 days [D1]. \n\nAs requested by the marketing guidelines, here are recommendations structured as experiments to be reviewed by a human:\n\n*   **Experiment Proposal:** Test the expense tool trial offer in an acquisition campaign using a random A/B assignment [D3]. \n*   **Primary Metric & Sample Size:** Define one primary metric and ensure each variant reaches a minimum sample size of at least 1,000 customers [D3, D4].\n*   **Duration:** Run the test for at least 14 days to capture both weekday and weekend behavior [D4].\n*   **Decision Rule:** Adopt the variant only if the difference in the primary metric is statistically significant at the 5 percent level [D4].",
+      "seconds": 19.9,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1796
+    },
+    {
+      "question": "Which offer needs finance approval above the standard rate?",
+      "answer": "Based on the provided evidence, the **Bonus Points** offer requires finance approval above the standard rate [D1]. This offer provides extra reward points on spend during the first 90 days [D1]. \n\nPer marketing strategy guidelines, recommendations should be presented as experiments for human review [Guidelines]:\n* **Experiment Recommendation:** Test the Bonus Points offer against other offers using random A/B assignment, ensuring finance approval is secured prior to launch and that a primary metric and minimum sample size are defined [D1, D4].",
+      "seconds": 4.9,
+      "citation_tags_ok": true,
+      "right_source_used": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 1964
+    },
+    {
+      "question": "How many conversions were there in total?",
+      "answer": "Based on the provided data, there were a total of 513 conversions [DATA]. \n\n**Recommendation as an experiment to test:**\n*   Test tracking conversions at a more granular level (e.g., by campaign or channel) to analyze performance variations, pending human review.",
+      "seconds": 28.6,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 687
+    },
+    {
+      "question": "How many campaigns are there?",
+      "answer": "Based on the provided evidence, there are 36 campaigns [DATA]. \n\nRecommendation as an experiment to test, to be reviewed by a human:\n* Test verifying the total campaign count against an independent data source (e.g., CRM logs) to ensure the SQL query result is accurate.",
+      "seconds": 11.6,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 672
+    },
+    {
+      "question": "What was the total campaign spend in INR?",
+      "answer": "Based on the provided evidence, the total campaign spend was 453,592.84 INR [DATA]. \n\nRecommendation as an experiment to be reviewed by a human:\n* **Experiment:** Test cross-referencing the `campaign_summary` table cost aggregation with individual channel-level spend logs to verify that 453,592.84 INR [DATA] accounts for all marketing disbursements accurately.",
+      "seconds": 31.0,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 790
+    },
+    {
+      "question": "Which channel has the highest cost per conversion?",
+      "answer": "Based on the provided evidence, Direct Mail has the highest cost per conversion (CPA) at 2549.0207575757577 [DATA]. \n\nRecommendation as an experiment to test, to be reviewed by a human: Test reducing the budget allocated to Direct Mail while reallocating funds to lower-CPA channels to observe the impact on overall conversions.",
+      "seconds": 12.7,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 822
+    },
+    {
+      "question": "Which channel has the highest click-through rate?",
+      "answer": "Based on the provided data, the Search channel has the highest click-through rate (CTR) at approximately 0.117 [DATA]. \n\nRecommendation as an experiment to test, to be reviewed by a human:\n* **Test:** Allocate a larger portion of the budget to the Search channel to see if it maintains its high CTR and drives more efficient conversions.",
+      "seconds": 23.2,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 786
+    },
+    {
+      "question": "How many customers are in the West region?",
+      "answer": "Based on the provided evidence, there are 726 customers in the West region [DATA]. \n\nRecommendation as an experiment to test, pending human review:\n* Test targeting marketing campaigns specifically to the 726 customers in the West region [DATA] to measure engagement and conversion rates compared to other regions.",
+      "seconds": 19.5,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 707
+    },
+    {
+      "question": "What is the total number of clicks?",
+      "answer": "Based on the provided data, the total number of clicks is 5,910 [DATA]. \n\nRecommendation for a human review:\n* Test if breaking down these 5,910 clicks by campaign source provides additional actionable insights.",
+      "seconds": 16.2,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 668
+    },
+    {
+      "question": "Which single campaign had the most conversions? Give its campaign id.",
+      "answer": "Based on the provided evidence, the campaign with the most conversions is CMP003, which had 24 conversions [DATA]. \n\nRecommendation for human review:\n* Test campaign CMP003's strategies in future marketing initiatives to see if high conversion performance can be replicated [DATA].",
+      "seconds": 11.5,
+      "citation_tags_ok": true,
+      "data_correct": true,
+      "relevance": 5,
+      "faithfulness": 5,
+      "tokens_including_judge": 722
+    }
+  ]
+}
